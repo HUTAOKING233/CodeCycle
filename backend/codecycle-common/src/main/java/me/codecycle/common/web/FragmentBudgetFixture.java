@@ -3,318 +3,318 @@ package me.codecycle.common.web;
 /** Synthetic fragment-budget fixture for C07. */
 final class FragmentBudgetFixture {
     int sample1() {
-        return 1;
-    }
-    int sample2() {
         return 2;
     }
-    int sample3() {
+    int sample2() {
         return 3;
     }
-    int sample4() {
+    int sample3() {
         return 4;
     }
-    int sample5() {
+    int sample4() {
         return 5;
     }
-    int sample6() {
+    int sample5() {
         return 6;
     }
-    int sample7() {
+    int sample6() {
         return 7;
     }
-    int sample8() {
+    int sample7() {
         return 8;
     }
-    int sample9() {
+    int sample8() {
         return 9;
     }
-    int sample10() {
+    int sample9() {
         return 10;
     }
-    int sample11() {
+    int sample10() {
         return 11;
     }
-    int sample12() {
+    int sample11() {
         return 12;
     }
-    int sample13() {
+    int sample12() {
         return 13;
     }
-    int sample14() {
+    int sample13() {
         return 14;
     }
-    int sample15() {
+    int sample14() {
         return 15;
     }
-    int sample16() {
+    int sample15() {
         return 16;
     }
-    int sample17() {
+    int sample16() {
         return 17;
     }
-    int sample18() {
+    int sample17() {
         return 18;
     }
-    int sample19() {
+    int sample18() {
         return 19;
     }
-    int sample20() {
+    int sample19() {
         return 20;
     }
-    int sample21() {
+    int sample20() {
         return 21;
     }
-    int sample22() {
+    int sample21() {
         return 22;
     }
-    int sample23() {
+    int sample22() {
         return 23;
     }
-    int sample24() {
+    int sample23() {
         return 24;
     }
-    int sample25() {
+    int sample24() {
         return 25;
     }
-    int sample26() {
+    int sample25() {
         return 26;
     }
-    int sample27() {
+    int sample26() {
         return 27;
     }
-    int sample28() {
+    int sample27() {
         return 28;
     }
-    int sample29() {
+    int sample28() {
         return 29;
     }
-    int sample30() {
+    int sample29() {
         return 30;
     }
-    int sample31() {
+    int sample30() {
         return 31;
     }
-    int sample32() {
+    int sample31() {
         return 32;
     }
-    int sample33() {
+    int sample32() {
         return 33;
     }
-    int sample34() {
+    int sample33() {
         return 34;
     }
-    int sample35() {
+    int sample34() {
         return 35;
     }
-    int sample36() {
+    int sample35() {
         return 36;
     }
-    int sample37() {
+    int sample36() {
         return 37;
     }
-    int sample38() {
+    int sample37() {
         return 38;
     }
-    int sample39() {
+    int sample38() {
         return 39;
     }
-    int sample40() {
+    int sample39() {
         return 40;
     }
-    int sample41() {
+    int sample40() {
         return 41;
     }
-    int sample42() {
+    int sample41() {
         return 42;
     }
-    int sample43() {
+    int sample42() {
         return 43;
     }
-    int sample44() {
+    int sample43() {
         return 44;
     }
-    int sample45() {
+    int sample44() {
         return 45;
     }
-    int sample46() {
+    int sample45() {
         return 46;
     }
-    int sample47() {
+    int sample46() {
         return 47;
     }
-    int sample48() {
+    int sample47() {
         return 48;
     }
-    int sample49() {
+    int sample48() {
         return 49;
     }
-    int sample50() {
+    int sample49() {
         return 50;
     }
-    int sample51() {
+    int sample50() {
         return 51;
     }
-    int sample52() {
+    int sample51() {
         return 52;
     }
-    int sample53() {
+    int sample52() {
         return 53;
     }
-    int sample54() {
+    int sample53() {
         return 54;
     }
-    int sample55() {
+    int sample54() {
         return 55;
     }
-    int sample56() {
+    int sample55() {
         return 56;
     }
-    int sample57() {
+    int sample56() {
         return 57;
     }
-    int sample58() {
+    int sample57() {
         return 58;
     }
-    int sample59() {
+    int sample58() {
         return 59;
     }
-    int sample60() {
+    int sample59() {
         return 60;
     }
-    int sample61() {
+    int sample60() {
         return 61;
     }
-    int sample62() {
+    int sample61() {
         return 62;
     }
-    int sample63() {
+    int sample62() {
         return 63;
     }
-    int sample64() {
+    int sample63() {
         return 64;
     }
-    int sample65() {
+    int sample64() {
         return 65;
     }
-    int sample66() {
+    int sample65() {
         return 66;
     }
-    int sample67() {
+    int sample66() {
         return 67;
     }
-    int sample68() {
+    int sample67() {
         return 68;
     }
-    int sample69() {
+    int sample68() {
         return 69;
     }
-    int sample70() {
+    int sample69() {
         return 70;
     }
-    int sample71() {
+    int sample70() {
         return 71;
     }
-    int sample72() {
+    int sample71() {
         return 72;
     }
-    int sample73() {
+    int sample72() {
         return 73;
     }
-    int sample74() {
+    int sample73() {
         return 74;
     }
-    int sample75() {
+    int sample74() {
         return 75;
     }
-    int sample76() {
+    int sample75() {
         return 76;
     }
-    int sample77() {
+    int sample76() {
         return 77;
     }
-    int sample78() {
+    int sample77() {
         return 78;
     }
-    int sample79() {
+    int sample78() {
         return 79;
     }
-    int sample80() {
+    int sample79() {
         return 80;
     }
-    int sample81() {
+    int sample80() {
         return 81;
     }
-    int sample82() {
+    int sample81() {
         return 82;
     }
-    int sample83() {
+    int sample82() {
         return 83;
     }
-    int sample84() {
+    int sample83() {
         return 84;
     }
-    int sample85() {
+    int sample84() {
         return 85;
     }
-    int sample86() {
+    int sample85() {
         return 86;
     }
-    int sample87() {
+    int sample86() {
         return 87;
     }
-    int sample88() {
+    int sample87() {
         return 88;
     }
-    int sample89() {
+    int sample88() {
         return 89;
     }
-    int sample90() {
+    int sample89() {
         return 90;
     }
-    int sample91() {
+    int sample90() {
         return 91;
     }
-    int sample92() {
+    int sample91() {
         return 92;
     }
-    int sample93() {
+    int sample92() {
         return 93;
     }
-    int sample94() {
+    int sample93() {
         return 94;
     }
-    int sample95() {
+    int sample94() {
         return 95;
     }
-    int sample96() {
+    int sample95() {
         return 96;
     }
-    int sample97() {
+    int sample96() {
         return 97;
     }
-    int sample98() {
+    int sample97() {
         return 98;
     }
-    int sample99() {
+    int sample98() {
         return 99;
     }
-    int sample100() {
+    int sample99() {
         return 100;
     }
-    int sample101() {
+    int sample100() {
         return 101;
     }
-    int sample102() {
+    int sample101() {
         return 102;
     }
-    int sample103() {
+    int sample102() {
         return 103;
     }
-    int sample104() {
+    int sample103() {
         return 104;
     }
-    int sample105() {
+    int sample104() {
         return 105;
+    }
+    int sample105() {
+        return 106;
     }
 }
