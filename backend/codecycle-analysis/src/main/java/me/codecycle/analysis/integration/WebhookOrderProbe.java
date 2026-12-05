@@ -20,6 +20,13 @@ public final class WebhookOrderProbe {
     }
 
     public static boolean withinLimit(int[] values, int limit) {
+        requireNonNegativeLimit(limit);
         return totalNonNegative(values) <= limit;
+    }
+
+    private static void requireNonNegativeLimit(int limit) {
+        if (limit < 0) {
+            throw new IllegalArgumentException("limit must be non-negative");
+        }
     }
 }
